@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VisitFlow | Clinic attendance & wait times</title><link rel="stylesheet" href="style.css"></head>
+<body style="--ink:#07534f;--accent:#25ba91"><header><b>✚ VisitFlow</b><small>Jan – Jun 2026 · Synthetic data</small></header>
+<h1>Clinic attendance & wait times</h1><p>Where are appointments missed, and how long do attendees wait? Select a metric to update both charts.</p>
+<nav><select id="period" aria-label="Period"><option value="0">All six months</option><option value="1">Jan – Mar</option><option value="2">Apr – Jun</option></select>
+<select id="segment" aria-label="Filter shifts"><option value="">All shifts</option></select><select id="metric" aria-label="Metric"></select><button id="export">Export filtered CSV ↓</button></nav>
+<section id="cards"></section><main><article><h2 id="headline"></h2><div id="rank"></div></article><article><h2>Monthly trend</h2><div id="trend"></div></article></main>
+<p id="insight" aria-live="polite"></p><article class="scroll"><table id="table"></table></article>
+<details><summary>How the figures are calculated</summary><p>One row represents a scheduled appointment. A no_show value of 1 marks a missed visit. Missed rate divides missed visits by bookings. Average wait counts only attended appointments. Blank waits are excluded, never treated as zero.</p><p>3,600 fictional records for practice. These comparisons cannot establish cause and effect.</p>
+<a href="data.csv" download>Full CSV</a> · <a href="analysis.sql" download>SQLite queries</a> · <a href="analyze.py" download>Python analysis</a></details>
+<footer>G. Sreekar Goud <small>Data analyst portfolio</small></footer><script src="data.js"></script><script src="dashboard.js"></script></body></html>
